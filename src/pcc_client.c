@@ -147,5 +147,3 @@ int main(int argc, char *argv[]) {
     printf("# of printable characters: %u\n", ntohl(net_count));
     return 0;
 }
-
-// AI chat: https://github.com/features/copilot

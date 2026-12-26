@@ -212,5 +212,3 @@ int main(int argc, char *argv[]) {
     printf("Served %u client(s) successfully\n", served_clients);
     return 0;
 }
-
-// AI chat: https://github.com/features/copilot
